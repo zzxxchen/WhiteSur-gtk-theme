@@ -559,3 +559,8 @@ tab-group {
     overflow-clip-margin: 0;
   }
 }
+
+/* Vertical tabs */
+#vertical-tabs #tabbrowser-tabs {
+	--tab-border-radius: 6px !important;
+}
