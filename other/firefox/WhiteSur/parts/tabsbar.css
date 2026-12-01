@@ -594,9 +594,9 @@ tab-group {
    above no longer apply and the native 32px pill is used. Restore the native
    close-button metrics the tab styling would otherwise override. */
 #vertical-tabs #tabbrowser-tabs[orient="vertical"]:not([expanded]) .tab-close-button {
-	width: 15px !important;
-	height: 15px !important;
-	padding: 3.5px !important;
+	width: 16px !important;
+	height: 16px !important;
+	padding: 0 !important;
 	margin: 0 !important;
 	border-radius: 100% !important;
 	outline: none !important;
