@@ -501,3 +501,9 @@ tab-group {
 #vertical-tabs #tabbrowser-tabs[orient="vertical"]:not([expanded="false"]) .tabbrowser-tab[selected]:hover .tab-background {
 	background-color: color-mix(in srgb, var(--gnome-toolbar-color) 20%, transparent) !important;
 }
+
+/* Keep the new-tab row on the same 6px gutter as the tabs. */
+#vertical-tabs #vertical-tabs-newtab-button,
+#tabbrowser-arrowscrollbox[orient="vertical"] > #tabbrowser-arrowscrollbox-periphery > #tabs-newtab-button {
+	margin-inline: 6px !important;
+}
