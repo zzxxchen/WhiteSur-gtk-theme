@@ -477,7 +477,7 @@ tab-group {
 }
 
 /* Vertical tabs follow WhiteSur .navigation-sidebar rows: 6px radius,
-   8px inset, 3px gap. Selected is 15% of the foreground, hover 10%,
+   11px left / 8px right inset, 3px gap. Selected is 15% of the foreground, hover 10%,
    selected+hover 20%. The collapsed icon rail keeps its own capsule. */
 #vertical-tabs #tabbrowser-tabs[orient="vertical"]:not([expanded="false"]) {
 	/* The theme draws the sidebar border inside its width and the splitter
@@ -495,7 +495,7 @@ tab-group {
 
 #vertical-tabs #tabbrowser-tabs[orient="vertical"]:not([expanded="false"]) .tab-background {
 	border-radius: 6px !important;
-	margin-inline: 8px !important;
+	margin-inline: 11px 8px !important;
 	margin-block: 1.5px !important;
 	border: none !important;
 	background-image: none !important;
@@ -524,5 +524,5 @@ tab-group {
 /* Keep the new-tab row on the same gutter as the tabs. */
 #vertical-tabs #vertical-tabs-newtab-button,
 #tabbrowser-arrowscrollbox[orient="vertical"] > #tabbrowser-arrowscrollbox-periphery > #tabs-newtab-button {
-	margin-inline: 8px !important;
+	margin-inline: 11px 8px !important;
 }
