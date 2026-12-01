@@ -477,13 +477,13 @@ tab-group {
 }
 
 /* Vertical tabs follow WhiteSur .navigation-sidebar rows: 6px radius,
-   6px inset, 3px gap. Selected is 15% of the foreground, hover 10%,
+   8px inset, 3px gap. Selected is 15% of the foreground, hover 10%,
    selected+hover 20%. The collapsed icon rail keeps its own capsule. */
 #vertical-tabs #tabbrowser-tabs[orient="vertical"]:not([expanded="false"]) {
 	/* The theme draws the sidebar border inside its width and the splitter
 	   lives in that last strip; keep it free so the gutter stays 6px and the
 	   sidebar can still be resized. */
-	margin-inline-end: 4px !important;
+	margin-inline-end: 2px !important;
 	--tab-border-radius: 6px !important;
 	--tab-background-color-hover: color-mix(in srgb, var(--gnome-toolbar-color) 10%, transparent) !important;
 	--tab-background-color-selected: color-mix(in srgb, var(--gnome-toolbar-color) 15%, transparent) !important;
@@ -495,7 +495,7 @@ tab-group {
 
 #vertical-tabs #tabbrowser-tabs[orient="vertical"]:not([expanded="false"]) .tab-background {
 	border-radius: 6px !important;
-	margin-inline: 6px !important;
+	margin-inline: 8px !important;
 	margin-block: 1.5px !important;
 	border: none !important;
 	background-image: none !important;
@@ -517,8 +517,13 @@ tab-group {
 	cursor: ew-resize !important;
 }
 
-/* Keep the new-tab row on the same 6px gutter as the tabs. */
+/* Restore the sidebar divider, which the widened splitter no longer paints. */
+#tabbrowser-tabbox {
+	border-inline-start: 1px solid var(--gnome-sidebar-border-color) !important;
+}
+
+/* Keep the new-tab row on the same gutter as the tabs. */
 #vertical-tabs #vertical-tabs-newtab-button,
 #tabbrowser-arrowscrollbox[orient="vertical"] > #tabbrowser-arrowscrollbox-periphery > #tabs-newtab-button {
-	margin-inline: 6px !important;
+	margin-inline: 8px !important;
 }
