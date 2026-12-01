@@ -560,7 +560,31 @@ tab-group {
   }
 }
 
-/* Vertical tabs */
-#vertical-tabs #tabbrowser-tabs {
-	--tab-border-radius: 6px !important;
+/* Vertical tabs: the selected tab is a full-bleed flat row, like a
+   sidebar list selection, instead of Firefox's rounded pill. Only the
+   expanded strip — the collapsed icon rail keeps its own capsule. */
+#vertical-tabs #tabbrowser-tabs[expanded] {
+	--tab-border-radius: 0 !important;
+}
+
+#vertical-tabs #tabbrowser-tabs[expanded] .tabbrowser-tab {
+	padding-block: 0 !important;
+}
+
+#vertical-tabs #tabbrowser-tabs[expanded] .tab-background {
+	margin-inline: 0 !important;
+	border-radius: 0 !important;
+}
+
+#vertical-tabs #tabbrowser-tabs[expanded] .tabbrowser-tab:not([selected]):hover .tab-background {
+	box-shadow: none !important;
+	background-image: none !important;
+}
+
+#vertical-tabs #tabbrowser-tabs[expanded] .tab-background:is([selected]),
+#vertical-tabs #tabbrowser-tabs[expanded] .tabbrowser-tab[selected]:hover .tab-background {
+	margin: 0 !important;
+	border: none !important;
+	background-image: none !important;
+	box-shadow: none !important;
 }
