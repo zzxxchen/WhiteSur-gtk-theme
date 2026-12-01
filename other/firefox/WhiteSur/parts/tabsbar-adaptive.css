@@ -552,8 +552,9 @@ tab-group {
 	pointer-events: none;
 }
 
-/* Keep the new-tab row on the same gutter as the tabs. */
-#vertical-tabs #vertical-tabs-newtab-button,
-#tabbrowser-arrowscrollbox[orient="vertical"] > #tabbrowser-arrowscrollbox-periphery > #tabs-newtab-button {
+/* Keep the new-tab row on the same gutter as the tabs (expanded only: in the
+   icon rail Firefox centres it itself, matching the tab pills). */
+#vertical-tabs #tabbrowser-tabs[orient="vertical"][expanded] #vertical-tabs-newtab-button,
+#vertical-tabs #tabbrowser-tabs[orient="vertical"][expanded] #tabbrowser-arrowscrollbox > #tabbrowser-arrowscrollbox-periphery > #tabs-newtab-button {
 	margin-inline: 11px 8px !important;
 }
