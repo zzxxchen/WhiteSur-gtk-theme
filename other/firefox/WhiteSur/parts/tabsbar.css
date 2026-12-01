@@ -566,6 +566,8 @@ tab-group {
 /* Same 6px corner radius in the expanded list and the collapsed icon rail. */
 #vertical-tabs #tabbrowser-tabs[orient="vertical"] {
 	--tab-border-radius: 6px !important;
+	--tab-background-color-hover: color-mix(in srgb, var(--gnome-toolbar-color) 10%, transparent) !important;
+	--tab-background-color-selected: color-mix(in srgb, var(--gnome-toolbar-color) 15%, transparent) !important;
 }
 
 #vertical-tabs #tabbrowser-tabs[orient="vertical"][expanded] {
@@ -573,8 +575,6 @@ tab-group {
 	   lives in that last strip; keep it free so the gutter stays even and the
 	   sidebar can still be resized. */
 	margin-inline-end: 2px !important;
-	--tab-background-color-hover: color-mix(in srgb, var(--gnome-toolbar-color) 10%, transparent) !important;
-	--tab-background-color-selected: color-mix(in srgb, var(--gnome-toolbar-color) 15%, transparent) !important;
 }
 
 #vertical-tabs #tabbrowser-tabs[orient="vertical"][expanded] .tabbrowser-tab {
