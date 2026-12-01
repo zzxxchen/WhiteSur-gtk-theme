@@ -13,7 +13,7 @@
 }
 
 /* OPTIONAL: Use system theme icons instead of Adwaita icons included by theme */
-@media (-moz-bool-pref: "gnomeTheme.systemIcons"), -moz-pref("gnomeTheme.systemIcons") {
+@media -moz-pref("gnomeTheme.systemIcons") {
 	/* Window buttons */
 	:root[tabsintitlebar] #titlebar .titlebar-button .toolbarbutton-icon,
 	:root[tabsintitlebar][inFullscreen] #window-controls toolbarbutton .toolbarbutton-icon {

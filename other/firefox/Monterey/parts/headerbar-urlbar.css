@@ -35,7 +35,7 @@ toolbarspring {
 	min-width: 360px !important;
 }
 
-/* Pin the urlbar container to the 360px width. */
+/* Pin the urlbar container to the 360px width */
 #urlbar-container,
 .urlbar-container,
 #wrapper-urlbar-container,
@@ -43,13 +43,13 @@ toolbarspring {
 	flex: 0 0 360px !important;
 }
 
-/* Push the trailing buttons to the far end. */
+/* Push the trailing buttons to the far end */
 #nav-bar-customization-target > #urlbar-container,
 #nav-bar-customization-target > #wrapper-urlbar-container {
 	margin-right: auto !important;
 }
 
-/* Keep toolbar button spacing in customize mode. */
+/* Keep toolbar button spacing in customize mode */
 :root[customizing] #nav-bar-customization-target > toolbarpaletteitem {
 	min-width: 38px !important;
 }
@@ -141,7 +141,7 @@ toolbarspring {
 	padding-block: 5px !important;
 	border-radius: 5px !important;
 }
-/* Set only the color; the shorthand drops the open-tabs icon. */
+/* Set only the color; the shorthand drops the open-tabs icon */
 .urlbarView-action {
 	background-color: transparent !important;
 }
@@ -347,9 +347,7 @@ toolbarspring {
   }
 
   /* stylelint-disable media-query-no-invalid */
-  @media (not (-moz-bool-pref: "browser.urlbar.searchModeSwitcher.featureGate")) and
-         (not (-moz-bool-pref: "browser.urlbar.scotchBonnet.enableOverride")),
-         (not -moz-pref("browser.urlbar.searchModeSwitcher.featureGate")) and
+  @media (not -moz-pref("browser.urlbar.searchModeSwitcher.featureGate")) and
          (not -moz-pref("browser.urlbar.scotchBonnet.enableOverride")) {
 	display: none;
   }

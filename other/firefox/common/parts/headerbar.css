@@ -136,13 +136,6 @@ toolbar .toolbaritem-combined-buttons > .toolbarbutton-1 {
 	box-shadow: inset 0 0 0 2px var(--gnome-focused-urlbar-highlight-color) !important;
 }
 
-/* Use the theme primary for text selection. */
-.urlbar-input::selection,
-.searchbar-textbox::selection {
-	background-color: var(--theme-primary-color, #315bef) !important;
-	color: #ffffff !important;
-}
-
 /* URL bar results (shared) */
 
 /* Result list metrics and colors */
@@ -164,9 +157,7 @@ toolbar .toolbaritem-combined-buttons > .toolbarbutton-1 {
 }
 
 .urlbarView {
-	/* Use the theme primary for result links */
-	--link-color: var(--theme-primary-color, #315bef) !important;
-	/* Match the 6px panel padding */
+	/* Match the 6px panel padding; result links keep the system accent */
 	padding-block: 6px !important;
 	padding-inline: 0 !important;
 }
@@ -238,8 +229,7 @@ toolbar .toolbaritem-combined-buttons > .toolbarbutton-1 {
 	--button-background-color-muted: var(--gnome-headerbar-button-combined-background) !important;
 }
 
-@media (-moz-bool-pref: "browser.urlbar.trustPanel.featureGate"),
-       -moz-pref("browser.urlbar.trustPanel.featureGate") {
+@media -moz-pref("browser.urlbar.trustPanel.featureGate") {
 	#trust-icon-container {
 		border-radius: 5px !important;
 		margin: 3px 0 !important;

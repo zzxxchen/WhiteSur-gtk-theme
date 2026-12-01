@@ -31,7 +31,7 @@ toolbarspring {
 	background: transparent !important;
 	border-radius: 8px !important;
 	padding: 0 !important;
-	/* Keep the overhanging joint background from swallowing clicks. */
+	/* Keep the overhanging joint background from swallowing clicks */
 	pointer-events: none !important;
 }
 
@@ -40,7 +40,7 @@ toolbarspring {
 	border: none !important;
 	padding: 0 3px !important;
 	background: none !important;
-	/* The focus ring is drawn on #urlbar. */
+	/* The focus ring is drawn on #urlbar */
 	outline: 0 !important;
 }
 
@@ -106,7 +106,7 @@ toolbarspring {
 	border-radius: 5px !important;
 }
 
-/* Set only the color; the shorthand drops the open-tabs icon. */
+/* Set only the color; the shorthand drops the open-tabs icon */
 .urlbarView-action {
 	background-color: transparent !important;
 }
@@ -247,9 +247,7 @@ toolbarspring {
 	}
 
 	/* stylelint-disable media-query-no-invalid */
-	@media (not (-moz-bool-pref: "browser.urlbar.searchModeSwitcher.featureGate")) and
-	       (not (-moz-bool-pref: "browser.urlbar.scotchBonnet.enableOverride")),
-	       (not -moz-pref("browser.urlbar.searchModeSwitcher.featureGate")) and
+	@media (not -moz-pref("browser.urlbar.searchModeSwitcher.featureGate")) and
 	       (not -moz-pref("browser.urlbar.scotchBonnet.enableOverride")) {
 		display: none;
 	}
