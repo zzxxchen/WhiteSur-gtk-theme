@@ -507,19 +507,18 @@ tab-group {
 }
 
 /* The launcher splitter is a 1px hairline, which is almost impossible to
-   grab; widen its hit box over the empty tab gutter without moving anything. */
+   grab; widen its hit box over the empty tab gutter without moving anything,
+   and draw the divider on its outer edge (the sidebar paints none of its own). */
 #sidebar-launcher-splitter {
 	min-width: 6px !important;
 	margin-inline-start: -5px !important;
 	position: relative !important;
 	z-index: 10 !important;
 	background: transparent !important;
+	background-image: linear-gradient(to right,
+	        transparent calc(100% - 1px),
+	        var(--gnome-sidebar-border-color) calc(100% - 1px)) !important;
 	cursor: ew-resize !important;
-}
-
-/* Restore the sidebar divider, which the widened splitter no longer paints. */
-#tabbrowser-tabbox {
-	border-inline-start: 1px solid var(--gnome-sidebar-border-color) !important;
 }
 
 /* Keep the new-tab row on the same gutter as the tabs. */
