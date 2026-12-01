@@ -506,6 +506,17 @@ tab-group {
 	background-color: color-mix(in srgb, var(--gnome-toolbar-color) 20%, transparent) !important;
 }
 
+/* The launcher splitter is a 1px hairline, which is almost impossible to
+   grab; widen its hit box over the empty tab gutter without moving anything. */
+#sidebar-launcher-splitter {
+	min-width: 6px !important;
+	margin-inline-start: -5px !important;
+	position: relative !important;
+	z-index: 10 !important;
+	background: transparent !important;
+	cursor: ew-resize !important;
+}
+
 /* Keep the new-tab row on the same 6px gutter as the tabs. */
 #vertical-tabs #vertical-tabs-newtab-button,
 #tabbrowser-arrowscrollbox[orient="vertical"] > #tabbrowser-arrowscrollbox-periphery > #tabs-newtab-button {
