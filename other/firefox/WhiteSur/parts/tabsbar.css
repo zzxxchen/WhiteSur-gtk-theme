@@ -564,6 +564,10 @@ tab-group {
    6px inset, 3px gap. Selected is 15% of the foreground, hover 10%,
    selected+hover 20%. The collapsed icon rail keeps its own capsule. */
 #vertical-tabs #tabbrowser-tabs[orient="vertical"]:not([expanded="false"]) {
+	/* The theme draws the sidebar border inside its width and the splitter
+	   lives in that last strip; keep it free so the gutter stays 6px and the
+	   sidebar can still be resized. */
+	margin-inline-end: 4px !important;
 	--tab-border-radius: 6px !important;
 	--tab-background-color-hover: color-mix(in srgb, var(--gnome-toolbar-color) 10%, transparent) !important;
 	--tab-background-color-selected: color-mix(in srgb, var(--gnome-toolbar-color) 15%, transparent) !important;
