@@ -563,21 +563,25 @@ tab-group {
 /* Vertical tabs follow WhiteSur .navigation-sidebar rows: 6px radius,
    11px left / 8px right inset, 3px gap. Selected is 15% of the foreground, hover 10%,
    selected+hover 20%. The collapsed icon rail keeps its own capsule. */
-#vertical-tabs #tabbrowser-tabs[orient="vertical"]:not([expanded="false"]) {
+/* Same 6px corner radius in the expanded list and the collapsed icon rail. */
+#vertical-tabs #tabbrowser-tabs[orient="vertical"] {
+	--tab-border-radius: 6px !important;
+}
+
+#vertical-tabs #tabbrowser-tabs[orient="vertical"][expanded] {
 	/* The theme draws the sidebar border inside its width and the splitter
 	   lives in that last strip; keep it free so the gutter stays even and the
 	   sidebar can still be resized. */
 	margin-inline-end: 2px !important;
-	--tab-border-radius: 6px !important;
 	--tab-background-color-hover: color-mix(in srgb, var(--gnome-toolbar-color) 10%, transparent) !important;
 	--tab-background-color-selected: color-mix(in srgb, var(--gnome-toolbar-color) 15%, transparent) !important;
 }
 
-#vertical-tabs #tabbrowser-tabs[orient="vertical"]:not([expanded="false"]) .tabbrowser-tab {
+#vertical-tabs #tabbrowser-tabs[orient="vertical"][expanded] .tabbrowser-tab {
 	padding-block: 0 !important;
 }
 
-#vertical-tabs #tabbrowser-tabs[orient="vertical"]:not([expanded="false"]) .tab-background {
+#vertical-tabs #tabbrowser-tabs[orient="vertical"][expanded] .tab-background {
 	border-radius: 6px !important;
 	margin-inline: 11px 8px !important;
 	margin-block: 1.5px !important;
@@ -586,7 +590,21 @@ tab-group {
 	box-shadow: none !important;
 }
 
-#vertical-tabs #tabbrowser-tabs[orient="vertical"]:not([expanded="false"]) .tabbrowser-tab[selected]:hover .tab-background {
+/* Collapsed icon rail: Firefox removes the expanded attribute, so the rules
+   above no longer apply and the native 32px pill is used. Restore the native
+   close-button metrics the tab styling would otherwise override. */
+#vertical-tabs #tabbrowser-tabs[orient="vertical"]:not([expanded]) .tab-close-button {
+	width: 15px !important;
+	height: 15px !important;
+	padding: 3.5px !important;
+	margin: 0 !important;
+	border-radius: 100% !important;
+	outline: none !important;
+	background-image: none !important;
+	background-color: var(--gnome-tabbar-tab-active-hover-background) !important;
+}
+
+#vertical-tabs #tabbrowser-tabs[orient="vertical"][expanded] .tabbrowser-tab[selected]:hover .tab-background {
 	background-color: color-mix(in srgb, var(--gnome-toolbar-color) 20%, transparent) !important;
 }
 
