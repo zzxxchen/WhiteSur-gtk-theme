@@ -421,17 +421,22 @@ headerbar > windowhandle > box viewswitcher {
 tabbar {
   .start-action,
   .end-action {
-    padding: $container_padding;
+    padding: 0;
   }
 
-  .start-action:dir(ltr),
-  .end-action:dir(rtl) {
-    padding-right: 0;
+  .start-action > *,
+  .end-action > * {
+    margin: $container_padding;
   }
 
-  .start-action:dir(rtl),
-  .end-action:dir(ltr) {
-    padding-left: 0;
+  .start-action:dir(ltr) > *,
+  .end-action:dir(rtl) > * {
+    margin-right: 0;
+  }
+
+  .start-action:dir(rtl) > *,
+  .end-action:dir(ltr) > * {
+    margin-left: 0;
   }
 
   .box {
@@ -443,7 +448,8 @@ tabbar {
 
     @if $monterey == 'false' {
       padding: 0;
-      background-color: gtkmix(black, $header_bg, 15%);
+      background-color: gtkmix(black, $base_color, 6%);
+      border-top: 1px solid $borders_color;
     } @else {
       padding: $container_padding / 2 0;
       background-color: $header_bg;
@@ -539,12 +545,23 @@ tabbar {
   }
 
   scrolledwindow:not(.pinned) {
+    @if $monterey == 'false' {
+      margin-left: -2px;
+      margin-right: -2px;
+    }
+
     tabbox > tabboxchild {
       @if $monterey == 'false' {
         margin: 0 -3px;
       } @else {
         margin: 0;
       }
+    }
+  }
+
+  @if $monterey == 'false' {
+    toolbarview > .top-bar &:not(.inline) {
+      margin-top: -1px;
     }
   }
 
@@ -561,6 +578,16 @@ tabbar {
           padding: 0 $container_padding / 2;
         }
       }
+    }
+  }
+}
+
+@if $monterey == 'false' {
+  .nautilus-window,
+  #NautilusFileChooser,
+  .nautilus-file-chooser {
+    toolbarview > .top-bar tabbar:not(.inline) {
+      margin-top: 0;
     }
   }
 }
