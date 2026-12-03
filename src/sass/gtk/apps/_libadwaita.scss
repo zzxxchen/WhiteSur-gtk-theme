@@ -593,16 +593,6 @@ tabbar {
   }
 }
 
-@if $monterey == 'false' {
-  .nautilus-window,
-  #NautilusFileChooser,
-  .nautilus-file-chooser {
-    toolbarview > .top-bar tabbar:not(.inline) {
-      margin-top: 0;
-    }
-  }
-}
-
 dnd tab {
   background-color: $base_color;
   color: $text_color;
