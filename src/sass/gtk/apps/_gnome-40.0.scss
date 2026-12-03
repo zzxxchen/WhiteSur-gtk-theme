@@ -165,7 +165,6 @@ $flap_sidebar_size: 240px;
       @if $monterey =='false' {
         background-color: gtkmix(black, $base_color, 6%);
         border-top: 1px solid $borders_color;
-        border-bottom: none;
         background-image: none;
       }
 
