@@ -1144,3 +1144,13 @@ tabthumbnail {
                 $wm_outline;
   }
 }
+
+.nautilus-window,
+#NautilusFileChooser,
+.nautilus-file-chooser {
+  headerbar {
+    &, &:backdrop {
+      border-bottom: 1px solid $header_border;
+    }
+  }
+}

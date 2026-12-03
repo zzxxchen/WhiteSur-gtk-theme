@@ -60,10 +60,6 @@ $flap_sidebar_size: 240px;
 .nautilus-window,
 #NautilusFileChooser,
 .nautilus-file-chooser {
-  headerbar {
-    border: none;
-  }
-
   @if $nautilus_style =='stable' or $nautilus_style =='glassy' {
     &.background.csd {
       &, &:backdrop {
