@@ -164,13 +164,20 @@ $flap_sidebar_size: 240px;
     .box {
       @if $monterey =='false' {
         background-color: gtkmix(black, $base_color, 6%);
-        border-top: 1px solid $borders_color;
         background-image: none;
+        border-top: 1px solid $borders_color;
       }
 
       @else {
         background-color: $base_color;
       }
+    }
+  }
+
+  .content-pane headerbar,
+  .sidebar-pane headerbar {
+    &, &:backdrop {
+      padding-bottom: 1px;
     }
   }
 
