@@ -1148,7 +1148,14 @@ tabthumbnail {
 .nautilus-window,
 #NautilusFileChooser,
 .nautilus-file-chooser {
-  headerbar {
+  .content-pane headerbar {
+    &, &:backdrop {
+      border-bottom: none;
+      padding-bottom: 1px;
+    }
+  }
+
+  .sidebar-pane headerbar {
     &, &:backdrop {
       border-bottom: none;
       padding-bottom: 1px;
