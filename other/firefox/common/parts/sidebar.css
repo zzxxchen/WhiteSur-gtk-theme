@@ -120,3 +120,8 @@ sidebar-main {
 	/* Drop the launcher button ring */
 	--button-border: 0 !important;
 }
+
+/* Library window: match the sidebar rows to the chrome's small text size */
+#placesList {
+	font-size: var(--font-size-small) !important;
+}
