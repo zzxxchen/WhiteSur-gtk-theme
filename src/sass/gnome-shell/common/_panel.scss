@@ -128,8 +128,8 @@ $panel_height: $menuitem_size;
 
   // panel menus
   .panel-button {
-    -natural-hpadding: 12px;
-    -minimum-hpadding: 12px;
+    -natural-hpadding: 9px;
+    -minimum-hpadding: 9px;
     color: $panel_fg;
     transition-duration: 150ms;
     border-radius: $bt_radius;
@@ -310,10 +310,14 @@ $panel_height: $menuitem_size;
   }
 
   Gjs_AggregateMenu.panel-button,
+  Gjs_QuickSettings.panel-button,
   Gjs_ui_panel_AggregateMenu.panel-button,
   Gjs_ui_panel_QuickSettings.panel-button {
+    -natural-hpadding: 2px !important;
+    -minimum-hpadding: 2px !important;
+
     .system-status-icon {
-      margin: 0 $base_padding / 2 !important;
+      margin: 0 3px !important;
     }
   }
 
@@ -327,8 +331,8 @@ $panel_height: $menuitem_size;
   Gjs_status_keyboard_InputSourceIndicator.panel-button, // Ibus
   Gjs_appindicatorsupport_rgcjonas_gmail_com_indicatorStatusIcon_IndicatorStatusIcon.panel-button,
   Gjs_appindicatorsupport_rgcjonas_gmail_com_indicatorStatusIcon_AppIndicatorsIndicatorStatusIcon.panel-button { // Fcitx
-    -natural-hpadding: 12px + $base_padding !important;
-    -minimum-hpadding: 12px + $base_padding !important;
+    -natural-hpadding: 9px !important;
+    -minimum-hpadding: 9px !important;
   }
 
   // transparent panel on lock & login screens
