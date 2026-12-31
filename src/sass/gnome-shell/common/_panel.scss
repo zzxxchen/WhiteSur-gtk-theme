@@ -321,6 +321,12 @@ $panel_height: $menuitem_size;
     }
   }
 
+  // Loupiote's standalone search button should use the same 16px icon box as tray icons
+  .loupiote-top-bar-button .system-status-icon {
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
   Gjs_ui_panel_AppMenuButton.panel-button,
   // .menubar-button, // For Fildem global menu
   .desktop-name-label { // For Unite
